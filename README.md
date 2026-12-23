@@ -1,5 +1,20 @@
 # Eliza Moreira Tattoo
 
+Website, booking flow and client portal for an independent tattoo artist in Lisbon.
+
+![Home page](docs/home.png)
+
+- **Clients** sign in with an email link, fill in the consent and health form, choose a free slot and see their sessions, loyalty stamps and referral code.
+- **The artist** manages her calendar, availability, support tickets and clients from an admin panel.
+- **Privacy:** health answers are protected with Postgres row-level security, so clients can only read their own data.
+- **Stack:** Next.js (App Router), TypeScript, Supabase, Vercel.
+
+To see the interface with invented data and no login, run it locally and open `/demo/portal` or `/demo/painel`.
+
+---
+
+## Documentação (PT)
+
 Site da Eliza Moreira, tatuadora independente em Lisboa. Next.js (App Router) + TypeScript, CSS simples com tokens de design.
 
 ## Correr localmente
